@@ -1,0 +1,6 @@
+{
+  "name": "Strong for Life",
+  "description": "Fortaleciendo almas, un corazón a la vez. Un espacio gratuito con reflexiones diarias, diario emocional, recursos y acompañamiento empático.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
